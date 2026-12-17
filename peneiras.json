@@ -108,15 +108,6 @@
         "fonte": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2swZWxtajZSak43MzlvcXl1NGlqR0RBVHp0Qk9JN1JzZElfTE9NLV9BWnNOLWJMQ21DOThKUGpwSm5rZXpBM3pNd29ZZklHaHZ6V1k4Tm40MFllXzJkR3ZjaVFGU3NybFFmV2tiWW1qX3RIMmVXWUNfTFl4cnZYOFhBMkZQUUc2QUtoYjhHWWNhcTYwbjJZY1E4UmtLbkFLcjRQbG0waVRRNmJ4OERDOHJxeEtTUGtUTDZCVGFaMXlWVm1v?oc=5"
     },
     {
-        "clube": "Fluminense realiza peneira para as categorias de base do basquete - Fluminense Football Club",
-        "esporte": "Basquete",
-        "cidade": "Fluminense Football Club",
-        "estado": "BR",
-        "categoria": "Publicado em: Thu, 08 Jan 2026",
-        "requisitos": "Confira os detalhes completos (datas, locais e categorias) acessando a matéria oficial.",
-        "fonte": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQemxvNEF4SXdUbXI0SW9RdS1CRC1nZXY1ZS16dWtFbnBGLTFVZHctMzM0N0lyMlhaeFJYY3VWblh4ZURnbEZjaE1jcG5pQ1ZaaExsQWREV3hVQ3VEUW5mN3hxWC1SNXMzOC1tWmx4MWVLRGhGbVE0YVl2M2xtQ1lXNFRpNDJMSEROTXd4dmNGZ2dnbVprSUxza1BGSnJkaVFkR1RYR2R3?oc=5"
-    },
-    {
         "clube": "São Bento promove peneira para dez categorias nesta segunda - PORQUE - O Jornalismo que faltava - portalporque.com.br",
         "esporte": "Geral",
         "cidade": "portalporque.com.br",
@@ -135,6 +126,15 @@
         "fonte": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkxQMkRDUUFCZjU0cUlQN3hxT3lyd0dtczFIRnFieTlwaS1kX1BqOHVZVXZhNjB5aFNKOVB6V1RLRXNmaGJ2dVVqVE1mbXZVaDU4Zk85bkFJUURYSFR5YnVzeTZEalpVeTFsM2YzcDBncVg4UTdBZ3QyaExoQmZTSEtHY0FmWkZlV3c?oc=5"
     },
     {
+        "clube": "Itália consulta Robinho Jr. para possível convocação para seleção de base - ESPN Brasil",
+        "esporte": "Geral",
+        "cidade": "ESPN Brasil",
+        "estado": "BR",
+        "categoria": "Publicado em: Tue, 25 Aug 2026",
+        "requisitos": "Confira os detalhes completos (datas, locais e categorias) acessando a matéria oficial.",
+        "fonte": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWXlycUI5VmltbUI2Ukk2N1ZUdXRvLUo5RG4tS2lTc2oxbDltVHpvaTFaVlplRUExbFZNcUVyQmZVT2ZMMzdYT2tuU3d2ZTcyak1Wb21LNkoxdnNleTFwNmtEOHdpTFpKZEdTQjRPMHNtV1ZIRy1ZQVVzZGQxUGdtaDF3cmtHUmMwNlpTM1BJSXJydHZlWWhHNGdCMEppQjVrQkpGb0ZBb1N1Smp0VmlDbzhmcTNON05RNW9R?oc=5"
+    },
+    {
         "clube": "Peneira da Caldense no Ronaldão reúne mais de 200 atletas - - Caldense",
         "esporte": "Geral",
         "cidade": "Caldense",
@@ -142,15 +142,6 @@
         "categoria": "Publicado em: Sat, 15 Aug 2026",
         "requisitos": "Confira os detalhes completos (datas, locais e categorias) acessando a matéria oficial.",
         "fonte": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGlEb2l2cndHNjJkc0FLTnNLUTA4OW1yeFFKOHZyVDNhaUY4QVItQVlKOFJkZ0Z0a3BvaEgyanJJbS1xNk55NmN3RC03MGR1cDV1U0JmR1djNzBtaHhGYm9xV01rTEEzTmMyYUpzbkdQQWx1VXVBbGcwNUlPYnhEN1NMalVXYlZZMDJaWGtRSFJqRnYtX2c?oc=5"
-    },
-    {
-        "clube": "Nalbert diz que erros na base prejudicam seleção masculina de vôlei: \"Pagamos uma conta alta\" - ge",
-        "esporte": "Vôlei",
-        "cidade": "ge",
-        "estado": "BR",
-        "categoria": "Publicado em: Tue, 21 Jul 2026",
-        "requisitos": "Confira os detalhes completos (datas, locais e categorias) acessando a matéria oficial.",
-        "fonte": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNng1emxkSzVPdjY2SXFGRVBxamJaVVNHT3Q5ZjQ4YlV3a1JEVUJaNTVmYTBaZFBFNkZVMUdITzMwbGtRT2xrUldOM3ZqbDM1NVVYQ3VmdE9mVTlyaUZmWVNjbDlvZ05uWUc5bldKUWtCQXpkWDVoZFM2Mi1PSnBicGxpVXpkZlJHMEJzTDV4Qks4NlFpS2NYcEZYU0t2eDBuWGxTUEhRWnhveUFvZzNEazZaZ0hGZjFwOUJvT0hSZ0hTaXNhNVJWSG9oRWZrZS1nRWx1eGRDSVRFQdIB6AFBVV95cUxQQjVLZmlXb3lVRW9sb3psTkxRMnpza3A2NWExeEZ1TkZnd0w1SWEzcTRoVVRxQ20yVlNHMkVUSUM4NGpSMXhBNmtJSUlrU2tPS1JvRFlXTWc4RXRrX3hjc2JQei13TnpiSjJpY1RoQnRkNTB1S0tnNk1kUXJScVdiVDdQS0ZRN1hlYjlkbzJJZDFseWNTbXp6bTBqMzBONkZLRXd4RkdGQnk4RUYyUHpMX25TWk9Qb2UwcjZmVkpIckJVV1NncXNFVzdQZnBKNG9tYTZ6THN0RElSUDN6QTkwNUJyRkxIdDdG?oc=5"
     },
     {
         "clube": "Confira o calendário do segundo semestre das Seleções Femininas de Base - CBF",
@@ -162,6 +153,15 @@
         "fonte": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcV9GdXI2d0F5UXY3X2xRZ1dLYVFrRmhIdFN1bXJ6Z0NzQUlMTnAzOUJpTENsMElEVXNBeWNHZWMzb1l0dkc2Y1E3T2hHV0NtWVBnX1plSkJVZjE0Q1BDOUE3TEs5ZnhIVXJxWFZNcVhoNFNIQUVmbHdWOEdvbG1JMzJMaFVCRE95bDJtaVA4ZXBKcVVSdElqeW5PbHdoWmU0M2R2MUhvRDhBdXRuMzlXUWdGcjdEOHpVR1V6djBmemdIemxXenRMQ05sbkVYT1BBVEZOMk5WdFRoMlo4dnVr?oc=5"
     },
     {
+        "clube": "Nalbert diz que erros na base prejudicam seleção masculina de vôlei: \"Pagamos uma conta alta\" - ge",
+        "esporte": "Vôlei",
+        "cidade": "ge",
+        "estado": "BR",
+        "categoria": "Publicado em: Tue, 21 Jul 2026",
+        "requisitos": "Confira os detalhes completos (datas, locais e categorias) acessando a matéria oficial.",
+        "fonte": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNng1emxkSzVPdjY2SXFGRVBxamJaVVNHT3Q5ZjQ4YlV3a1JEVUJaNTVmYTBaZFBFNkZVMUdITzMwbGtRT2xrUldOM3ZqbDM1NVVYQ3VmdE9mVTlyaUZmWVNjbDlvZ05uWUc5bldKUWtCQXpkWDVoZFM2Mi1PSnBicGxpVXpkZlJHMEJzTDV4Qks4NlFpS2NYcEZYU0t2eDBuWGxTUEhRWnhveUFvZzNEazZaZ0hGZjFwOUJvT0hSZ0hTaXNhNVJWSG9oRWZrZS1nRWx1eGRDSVRFQdIB6AFBVV95cUxQQjVLZmlXb3lVRW9sb3psTkxRMnpza3A2NWExeEZ1TkZnd0w1SWEzcTRoVVRxQ20yVlNHMkVUSUM4NGpSMXhBNmtJSUlrU2tPS1JvRFlXTWc4RXRrX3hjc2JQei13TnpiSjJpY1RoQnRkNTB1S0tnNk1kUXJScVdiVDdQS0ZRN1hlYjlkbzJJZDFseWNTbXp6bTBqMzBONkZLRXd4RkdGQnk4RUYyUHpMX25TWk9Qb2UwcjZmVkpIckJVV1NncXNFVzdQZnBKNG9tYTZ6THN0RElSUDN6QTkwNUJyRkxIdDdG?oc=5"
+    },
+    {
         "clube": "Prefeitura promove peneira para reforçar categorias de base do Futsal Barra Mansa - barramansa.rj.gov.br",
         "esporte": "Futsal",
         "cidade": "barramansa.rj.gov.br",
@@ -171,12 +171,12 @@
         "fonte": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdUU1ckg3NFkyeTFCWGFmZTdMRUxTYWJOcXVvWkhuTFktbjQ4LTB4VERnMEpDRk1ya0U4cnp5RUxFdjJxRjItaXpUX3JvMUdKOEJqWUZzTWl0b0sxdVNWMjJJYmtaUzRsbFBTN3pMSFBGSFh0UUhtN24zUE1JakRKcVJiX3lmOE16c2xPWDZtd1ZKWjVzRS1ISVF6eGhYdml6TnZLeDlUZ1F5d05VUE9KNg?oc=5"
     },
     {
-        "clube": "Acre vai receber observador técnico do Internacional para avaliação gratuita de atletas - ge",
-        "esporte": "Geral",
-        "cidade": "ge",
+        "clube": "Futsal azulino realiza peneira para duas categorias - Clube do Remo",
+        "esporte": "Futsal",
+        "cidade": "Clube do Remo",
         "estado": "BR",
-        "categoria": "Publicado em: Mon, 27 Jul 2026",
+        "categoria": "Publicado em: Mon, 08 Jun 2026",
         "requisitos": "Confira os detalhes completos (datas, locais e categorias) acessando a matéria oficial.",
-        "fonte": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2pIR0JUeW95WEtOT2FIYzlYOEstaEVCZHd5MTdBdTN4Nm5rYW1Na0kwMklJZVRKeDBWX25ZdU1iZFB3V1NFeF9YbVR5N3pLVUFxV0tWa01xVkJ0czZEYXd2dUhHMlJVdVlhdjFqdDBpZjVaSUFJQlh3T1hoUm5GcHJhTFI3V3hoR1ZDYXNjRXAyRnM3QXdIVElJZXQzSmY4YWFwTURnMFNSSjZTZFVkRVduQXM4VlAwcFRKa2dpWmYwcUR3azJmMGNlVGVDMWdXWTNLeTIyRHlpWXg2SDQtc0ctRHhOVHlo0gH3AUFVX3lxTE1ENFhBX2Vud1V1cEV2WXVSYnh2eGhiOTRTTks3ZWNyUktNYUJPbnVXODBsOHI3UVNDZHRFQjdiam9fb3BSYnZRRHowUFVXU3JyY1g0YkRVNFJaY2tMV2tnZTNJa0w1TFlVOVdSR3hteXFUQ1lRbEdta0VxYk4tdEpLWFV0dUlSM3hwdWdUbGRqVWlFNlBpVUVGX2d5Mlc0MjJCMkdubDR5TEVMN3p6dkVoR0xnbUNMWlZodTVMQWxEWW8tRjJzNEt5MFdON2EwZ0hHQk1VUGl2Ml9UMGdYc1ZvbDF0NW96Tm50QnNMTXZMSGdTQXFxTEU?oc=5"
+        "fonte": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPS2l1eURyVHlSRU1oelR1VTB5V3NfcEEwd1VrQXFLdEpUUDB0OEVxTEt1aDdYOTFSRDFwXzM2VFY1MDBKUnRVRWNycmdNdHU5eUNlWkRRb2RaYWhMMkFkTzJBN0ZidU5Zbmh1ZlNrQWJIMHZqZ1N6V0NxN1hlRGNzcUlqeWl1dmlOaHo4bFZ3YW0?oc=5"
     }
 ]
